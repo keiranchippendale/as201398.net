@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>AS201398</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+        <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+        <style>
+            body{background:#020617;color:white;font-family:ui-sans-serif,system-ui;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+            #particles-js{position:fixed;width:100%;height:100%;z-index:-1}
+            .gradient{background:linear-gradient(90deg,#818cf8,#22d3ee,#818cf8);-webkit-background-clip:text;color:transparent;background-size:300% 100%;animation:shine 14s linear infinite}
+            @keyframes shine{0%{background-position:0%}100%{background-position:300%}}
+            .card{background:rgba(255,255,255,.04);backdrop-filter:blur(28px);border:1px solid rgba(255,255,255,.08);box-shadow:0 0 40px rgba(99,102,241,.15);transition:all .5s cubic-bezier(.22,.61,.36,1)}
+            .card:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 0 70px rgba(99,102,241,.25)}
+            .navlink{position:relative}
+            .navlink:after{content:"";position:absolute;width:0;height:2px;left:0;bottom:-4px;background:#818cf8;transition:.4s}
+            .navlink:hover:after{width:100%}
+        </style>
+    </head>
+    <body>
+        <div id="particles-js"></div>
+        <header class="flex justify-between items-center px-8 py-6 border-b border-white/10 animate__animated animate__fadeInDown">
+            <div class="text-lg tracking-widest font-semibold flex items-center gap-3">
+                <i class="fa-solid fa-network-wired text-indigo-400"></i>
+                AS201398
+            </div>
+            <nav class="flex gap-8 text-sm text-gray-400">
+                <a class="navlink hover:text-white transition" target="_blank" href="https://bgp.tools/as/201398">BGP.tools</a>
+                <a class="navlink hover:text-white transition" target="_blank" href="https://www.peeringdb.com/net/31506">PeeringDB</a>
+                <a class="navlink hover:text-white transition" target="_blank" href="https://keiranchippendale.dev">Operator</a>
+            </nav>
+        </header>
+        <main class="min-h-screen flex flex-col items-center justify-center text-center px-6">
+            <h1 class="text-7xl font-black mb-8 gradient animate__animated animate__fadeInUp">AS201398</h1>
+            <p class="text-gray-400 max-w-xl leading-relaxed animate__animated animate__fadeInUp animate__delay-1s">
+                Independent backbone infrastructure engineered and operated by
+                <span class="text-indigo-400 font-semibold">Keiran Chippendale</span>.
+                Precision routed. Low latency. Direct paths.
+            </p>
+            <div class="mt-14 card rounded-2xl px-10 py-7 text-left max-w-xl w-full animate__animated animate__fadeInUp animate__delay-2s">
+                <div class="flex items-center gap-3 mb-4 text-indigo-400 font-semibold tracking-wide">
+                    <i class="fa-solid fa-terminal"></i>
+                    Edge Node Status
+                </div>
+                <div class="font-mono text-sm text-gray-300 space-y-2">
+                    <div><span class="text-gray-500">ipv6</span> 2a0b:4e07:b2::845</div>
+                    <div><span class="text-gray-500">asn</span> AS201398</div>
+                    <div><span class="text-gray-500">routing</span> global</div>
+                    <div><span class="text-gray-500">status</span> <span class="text-emerald-400">operational</span></div>
+                    <div><span class="text-gray-500">latency</span> <span id="latency" class="text-yellow-400">testing...</span></div>
+                </div>
+            </div>
+            <div class="mt-14 flex gap-10 text-gray-500 text-xl animate__animated animate__fadeInUp animate__delay-3s">
+                <i class="fa-solid fa-globe hover:text-indigo-400 transition"></i>
+                <i class="fa-solid fa-diagram-project hover:text-indigo-400 transition"></i>
+                <i class="fa-solid fa-satellite-dish hover:text-indigo-400 transition"></i>
+                <i class="fa-solid fa-server hover:text-indigo-400 transition"></i>
+                <i class="fa-solid fa-wave-square hover:text-indigo-400 transition"></i>
+            </div>
+            <p class="mt-14 text-xs text-gray-600 tracking-[0.35em] animate__animated animate__fadeIn animate__delay-4s">
+                PING • TRACE • PEER • ROUTE
+            </p>
+        </main>
+        <footer class="text-center pb-10 text-gray-600 text-xs tracking-widest">
+            Powered By AS201398
+        </footer>
+        <script>
+            particlesJS("particles-js", {
+                particles: {
+                    number: {
+                        value: 80,
+                        density: {
+                            enable: true,
+                            value_area: 900
+                        }
+                    },
+                    color: {
+                        value: ["#6366f1", "#22d3ee", "#818cf8"]
+                    },
+                    shape: {
+                        type: "circle"
+                    },
+                    opactiy: {
+                        value: .35,
+                        random: true
+                    },
+                    size: {
+                        value: 2.2,
+                        random: true
+                    },
+                    line_linked: {
+                        enable: true,
+                        distance: 150,
+                        color: "#6366f1",
+                        opacity: .15,
+                        width: 1
+                    },
+                    move: {
+                        enable: true,
+                        speed: .7,
+                        random: true,
+                        out_mode: "out"
+                    }
+                },
+                interactivity: {
+                    events: {
+                        onhover: {
+                            enable: true,
+                            mode: "grab"
+                        }
+                    },
+                    modes: {
+                        grab: {
+                            distance: 170,
+                            line_linked: {
+                                opacity: .3
+                            }
+                        }
+                    }
+                }
+            });
+
+            function updateLatency(ms) {
+                const el = document.getElementById("latency");
+                el.style.opacity = .3;
+                setTimeout(() => {
+                    el.textContent = ms + " ms";
+                    el.style.opacity = 1;
+                }, 150);
+            }
+
+            async function testLatency() {
+                const start = performance.now();
+                try {
+                    await fetch(location.href + "?t=" + Date.now(), {
+                        cache: "no-store"
+                    });
+                    updateLatency(Math.round(performance.now() - start));
+                } catch {
+                    updateLatency("timeout");
+                }
+            }
+
+            setInterval(testLatency, 4000);
+            testLatency();
+        </script>
+    </body>
+</html>
