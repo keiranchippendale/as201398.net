@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peering Policy | AS201398</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; }
+        .glass { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); }
+    </style>
+</head>
+<body class="font-sans leading-relaxed">
+    <div class="max-w-4xl mx-auto px-6 py-12">
+        <header class="text-center mb-16">
+            <div class="inline-block p-3 rounded-2xl bg-blue-600/20 mb-4">
+                <i class="fa-solid fa-network-wired text-4xl text-blue-400"></i>
+            </div>
+            <h1 class="text-5xl font-extrabold tracking-tight mb-2">AS201398</h1>
+            <p class="text-xl text-slate-400 font-medium">Keiran Chippendale &bull; Peering Policy</p>
+        </header>
+
+        <div class="glass rounded-3xl p-8 mb-8 border-l-4 border-l-green-500">
+            <div class="flex items-center gap-4">
+                <div class="h-4 w-4 bg-green-500 rounded-full animate-pulse"></div>
+                <h2 class="text-2xl font-bold">Policy Status: <span class="text-green-400 uppercase tracking-widest">Open</span></h2>
+            </div>
+            <p class="mt-2 text-slate-300">We maintain an open peering policy for all networks present at mutual connection points or IXPs.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 mb-12">
+            <div class="glass rounded-2xl p-6">
+                <i class="fa-solid fa-handshake text-blue-400 text-2xl mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">Requirements</h3>
+                <ul class="space-y-2 text-slate-400">
+                    <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Mutual Presence / Interconnect</li>
+                    <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Up-to-date PeeringDB Record</li>
+                    <li><i class="fa-solid fa-check text-green-500 mr-2"></i>Publicly Routable ASN</li>
+                    <li><i class="fa-solid fa-check text-green-500 mr-2"></i>24/7 NOC Contact</li>
+                </ul>
+            </div>
+            <div class="glass rounded-2xl p-6">
+                <i class="fa-solid fa-shield-halved text-blue-400 text-2xl mb-4"></i>
+                <h3 class="text-xl font-bold mb-2">Technical Rules</h3>
+                <ul class="space-y-2 text-slate-400">
+                    <li><i class="fa-solid fa-microchip text-slate-500 mr-2"></i>Strict Prefix Filtering</li>
+                    <li><i class="fa-solid fa-microchip text-slate-500 mr-2"></i>RPKI Valid Routes Only</li>
+                    <li><i class="fa-solid fa-microchip text-slate-500 mr-2"></i>No Default Routes / Transit</li>
+                    <li><i class="fa-solid fa-microchip text-slate-500 mr-2"></i>Max-Prefix limits strictly enforced</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="glass rounded-2xl p-8 mb-12">
+            <h3 class="text-2xl font-bold mb-4 flex items-center gap-3">
+                <i class="fa-solid fa-scale-balanced text-yellow-500"></i> Terms & Conditions
+            </h3>
+            <div class="space-y-4 text-slate-400 text-sm italic">
+                <p>AS201398 reserves the right to terminate any peering connection without prior notice if the peer is found to be abusing the network, causing instability, or violating technical requirements.</p>
+                <p>We may suspend sessions for maintenance or if a mutual connection is no longer commercially or technically viable. All peers are expected to maintain accurate IRR objects and ROAs.</p>
+            </div>
+        </div>
+
+        <footer class="text-center border-t border-slate-800 pt-12">
+            <h3 class="text-xl font-bold mb-6">Ready to Peer?</h3>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="/cdn-cgi/l/email-protection#412a242833202f6f2229283131242f25202d24012c20252423382a242833202f6f222e6f342a" class="bg-blue-600 hover:bg-blue-500 transition px-8 py-3 rounded-full font-bold flex items-center gap-2">
+                    <i class="fa-solid fa-envelope"></i> Contact NOC
+                </a>
+                <a href="https://www.peeringdb.com/asn/201398" target="_blank" class="bg-slate-700 hover:bg-slate-600 transition px-8 py-3 rounded-full font-bold flex items-center gap-2">
+                    <i class="fa-solid fa-database"></i> PeeringDB
+                </a>
+            </div>
+            <p class="mt-12 text-slate-500 text-sm">&copy; 2026 Made By Keiran. All rights reserved.</p>
+        </footer>
+    </div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>
